@@ -372,7 +372,7 @@ window.LEX = { showObject, TABLE };
     setTimeout(() => {
       i++;
       if (i >= TOTAL) finish(); else render();
-    }, ok ? 900 : 1500);
+    }, ok ? 1500 : 2200);
   }
 
   function finish() {

@@ -13,7 +13,7 @@
 
 ## Стек
 
-Чистый HTML/CSS/JS, без сборки. Единственная внешняя зависимость — `three` с unpkg (ES-модуль через importmap) и шрифты Google (Kelly Slab + Manrope).
+Чистый HTML/CSS/JS, без сборки. `three` 0.160.0 лежит рядом, в `assets/js/vendor/`. Снаружи грузятся только шрифты Google (Kelly Slab + Manrope).
 
 ## Локально
 
