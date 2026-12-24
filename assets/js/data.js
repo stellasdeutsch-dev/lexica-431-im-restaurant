@@ -97,7 +97,7 @@ const DIALOG = [
 const PHRASEN = [
   { de:'Ich hätte gern …',              ru:'Я бы хотел(а) …',             use:'Самая вежливая форма заказа. Дальше — <b>Akkusativ</b>: <b>einen</b> Salat, <b>eine</b> Suppe, <b>ein</b> Bier.' },
   { de:'Ich nehme …',                   ru:'Я возьму …',                  use:'Короче и увереннее. <b>Ich nehme das Schnitzel.</b>' },
-  { de:'Für mich bitte …',              ru:'Мне, пожалуйста, …',          use:'Когда заказываете на компанию. Ничего склонять не надо.' },
+  { de:'Für mich bitte …',              ru:'Мне, пожалуйста, …',          use:'Когда заказываете на компанию. Блюдо стоит в Akkusativ: einen Salat, eine Suppe.' },
   { de:'Was können Sie empfehlen?',     ru:'Что вы посоветуете?',         use:'Работает всегда. И официант вас сразу любит.' },
   { de:'Ein Tisch für zwei Personen.',  ru:'Столик на двоих.',            use:'Меняете число: <b>für drei / für vier Personen</b>.' },
   { de:'Haben Sie einen Tisch frei?',   ru:'У вас есть свободный столик?',use:'Без брони. <b>frei</b> — свободный, <b>besetzt</b> — занят.' },
